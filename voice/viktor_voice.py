@@ -3,7 +3,7 @@ VIKTOR hands-free voice watcher (Windows, fully local, free/open-source only).
 
 Pipeline, all on this laptop:
   mic -> local voice-activity gate -> faster-whisper (local Whisper) spots the
-  wake phrase "Hey Viktor" -> your Hermes API (127.0.0.1:8642/v1)
+  wake phrase "Hey Viktor" -> your Hermes API (127.0.0.1:8731/v1)
   -> reply spoken with Windows voices (pyttsx3 / SAPI, offline).
 
 No wake model to train: the whisper transcription itself spots the phrase, so the
@@ -37,7 +37,7 @@ SR = 16000
 CHUNK = 1280  # 80 ms
 
 DEFAULT_CFG = {
-    "endpoint": "http://127.0.0.1:8642/v1",
+    "endpoint": "http://127.0.0.1:8731/v1",
     "apiKey": "",
     "sessionKey": "desktop-voice",
     "modelName": "hermes-agent",
